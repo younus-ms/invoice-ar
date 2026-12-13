@@ -1,0 +1,8 @@
+
+*.log
+.DS_Store
+android/build/
+android/keystore.jks
+build/
+node_modules/
+server/data/

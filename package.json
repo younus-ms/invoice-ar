@@ -1,0 +1,14 @@
+{
+  "name": "invoice-ar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline Arabic invoice app for freelancers and small shops (PWA + single file + Android WebView)",
+  "scripts": {
+    "test": "node --test test/core.test.cjs",
+    "build": "node build.mjs",
+    "shots": "node test/browser.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^23.11.1"
+  }
+}
